@@ -2,3 +2,8 @@ out/
 *.class
 .idea/
 *.iml
+
+out/
+LuckyNumber.csv
+Ex2LuckyNumber/
+*.ser
