@@ -8,7 +8,7 @@ public class LuckyNumbersLab {
     public static void main(String[] args) throws IOException {
         Random rand = new Random();
 
-        try (BufferedWriter bw = Files.newBufferedWriter(Path.of("LuckyNumber.csv"))) {
+        try (BufferedWriter bw = Files.newBuffered0Writer(Path.of("LuckyNumber.csv"))) {
             for (int i = 0; i < 500; i++) {
                 bw.write(Integer.toString(rand.nextInt(1000) + 1));
                 bw.newLine();
